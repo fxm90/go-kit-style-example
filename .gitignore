@@ -1,0 +1,5 @@
+# Binary from `go build ./cmd/greeter`
+/greeter
+
+# Test coverage
+coverage.out
